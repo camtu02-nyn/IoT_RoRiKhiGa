@@ -1,0 +1,24 @@
+body {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+}
+.card {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border: none;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+.card-header {
+  font-weight: bold;
+  border-radius: 12px 12px 0 0 !important;
+}
+.btn-outline-success,
+.btn-outline-danger,
+.btn-outline-warning,
+.btn-outline-dark {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+button small {
+  font-size: 0.8rem;
+}
